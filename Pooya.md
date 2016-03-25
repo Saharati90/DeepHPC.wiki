@@ -39,4 +39,5 @@ The time scheduling for this project is as follows:
 
 Reference:
 [1] https://www.tensorflow.org/
+
 [2] https://en.wikipedia.org/wiki/TensorFlow
