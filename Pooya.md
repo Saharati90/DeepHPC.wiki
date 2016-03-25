@@ -16,7 +16,7 @@ In our project we want to implement different architectures of neural networks w
 
  In this project we aim to measure the strong/weak scaling and the speed up of different neural network architectures to evaluate the effect of using hpc techniques in complex neural networks and measure the accuracy of different architectures on large datasets to evaluate how complexity affects neural network's learning and accuracy. To measure the accuracy of the network we will use logloss function which is generally used to measure the logarithm of the likelihood function for a Bernouli random distribution.
 
-# Time Scheduling:
+# Time Table:
 
 The time scheduling for this project is as follows:
 
