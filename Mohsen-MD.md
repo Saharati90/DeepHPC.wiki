@@ -5,5 +5,10 @@
 
 #Introduction
 Machine learning is an iterative experimental process. The common methodology in solving a problem involves a preliminary idea, upon which the first solution is developed. After building the proposed solution and performing experiments on the solution, more often than not one finds himself redesigning the architecture in an effort to overcome the shortcomings of the original solution. 
-To illustrate the point, imagine that we want to
+To illustrate the point, imagine that we want to build a speech recognition system capable of deciphering uttered letters in a wave file. One of the first solutions that may come to mind would be a multilayer neural network similar to the one depicted in figure 1. 
+
 ![simple network](https://raw.githubusercontent.com/Saharati90/DeepHPC/master/images/simple_network.png) 
+
+After implementing one such architecture and evaluating the results, one may notice that refining the network to a recurrent neural network instead of a simple network may result in better performance of the system. So the architecture is transformed into a network similar to figure 2.
+
+![RNN](https://raw.githubusercontent.com/Saharati90/DeepHPC/master/images/rnn.png) 
