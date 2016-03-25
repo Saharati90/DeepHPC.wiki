@@ -5,3 +5,5 @@
 
 #Introduction
 Machine learning is an iterative experimental process. The common methodology in solving a problem involves a preliminary idea, upon which the first solution is developed. After building the proposed solution and performing experiments on the solution, more often than not one finds himself redesigning the architecture in an effort to overcome the shortcomings of the original solution. 
+To illustrate the point, imagine that we want to
+![simple network](images/simple_network.png) 
