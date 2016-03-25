@@ -13,11 +13,19 @@ In our project we want to implement different architectures of neural networks w
 The time scheduling for this project is as follows:
 
 1) Data Clean Up
+
 2) Setting up and learning TensorFlow
+
 3) Setting up a small Neural Network (NN) in TensorFlow
+
 4) Running a full experimental NN on the dataset
+
 5) Probable debuggings
+
 6) Setting up Amazon Cloud
+
 7) Deploying the Architecture to Amazon
+
 8) Fine-Tuning
+
 9) Evaluation of the results
