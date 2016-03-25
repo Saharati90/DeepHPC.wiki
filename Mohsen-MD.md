@@ -9,6 +9,8 @@ To illustrate the point, imagine that we want to build a speech recognition syst
 
 ![simple network](https://raw.githubusercontent.com/Saharati90/DeepHPC/master/images/simple_network.png) 
 
-After implementing one such architecture and evaluating the results, one may notice that refining the network to a recurrent neural network instead of a simple network may result in better performance of the system. So the architecture is transformed into a network similar to figure 2.
+After implementing one such architecture and evaluating the results, one may notice that refining the network to a recurrent neural network instead of a simple network may be better able to capture the temporal dependency of the uttered letters and hence improve the performance of the system. So the architecture is transformed into a network similar to figure 2.
 
 ![RNN](https://raw.githubusercontent.com/Saharati90/DeepHPC/master/images/rnn.png) 
+
+This process of constantly implementing solutions, experimenting with them and then coming up with a redesign is very time consuming. A good portion of the time invested in this process goes towards running experiments with typically large data. 
