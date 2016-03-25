@@ -37,3 +37,8 @@ The time scheduling for this project is as follows:
 8) Fine-Tuning
 
 9) Evaluation of the results
+
+
+Reference:
+[1] https://www.tensorflow.org/
+[2] https://en.wikipedia.org/wiki/TensorFlow
