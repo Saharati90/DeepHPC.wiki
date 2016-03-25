@@ -8,11 +8,13 @@ Machine learning is an iterative experimental process. The common methodology in
 To illustrate the point, imagine that we want to build a speech recognition system capable of deciphering uttered letters in a wave file. One of the first solutions that may come to mind would be a multilayer neural network similar to the one depicted in the figure below. 
 
 ![simple network](https://raw.githubusercontent.com/Saharati90/DeepHPC/master/images/simple_network2.png) 
+
 _Picture credits: Andrew Ng_
 
 After implementing one such architecture and evaluating the results, one may notice that refining the network to a recurrent neural network instead of a simple network may be better able to capture the temporal dependency of the uttered letters and hence improve the performance of the system. So the architecture is transformed into a network similar to figure below.
 
 ![RNN](https://raw.githubusercontent.com/Saharati90/DeepHPC/master/images/rnn.png) 
+
 _Picture credits: Andrew Ng_
 
 
