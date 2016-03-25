@@ -22,4 +22,8 @@ This process of constantly implementing solutions, experimenting with them and t
 
 Given any computational model we also have the intuition that increasing the training data, we can achieve higher accuracies. But it is suggested [1] that there is an upper bound on the added performance when just increasing the volume of training data and after some point, one has to use more complicated learning techniques. In this work, we want to verify this hypothesis by testing different machine learning architectures on a dataset, increasing the volume of the data to a point where no significant improvement is resulted, and then improving the machine learning architecture each time. As the experiment time would become prohibitive, we will set-up a high performance computing environment for performing the experiments.
 
+
+#Methodology
+After cleaning up the data, we will apply a simple one layer neural network with a Logloss layer that computes the performance. We start by a small batch of data, and gradually increase the size of the training data up to a point when no significant increase in the performance is noted. 
+At this point, we will increase the complexity of our model, by iteratively changing our architecture to one that includes many more different hidden layers. Each time the amount of data that will produce the optimum accuracy is noted, along with performance metrics discussed in our Metrics section. 
  
