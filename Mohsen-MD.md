@@ -13,4 +13,6 @@ After implementing one such architecture and evaluating the results, one may not
 
 ![RNN](https://raw.githubusercontent.com/Saharati90/DeepHPC/master/images/rnn.png) 
 
-This process of constantly implementing solutions, experimenting with them and then coming up with a redesign is very time consuming. A good portion of the time invested in this process goes towards running experiments with typically large data. 
+This process of constantly implementing solutions, experimenting with them and then coming up with a redesign is very time consuming. A good portion of the time invested in this process goes towards running experiments with typically large data. Using techniques from HPC, and running experiments on large clusters is bound to reduce the timing of this iterative process and give the engineer the ability to try more novel solutions in shorter timeframes. 
+
+ 
