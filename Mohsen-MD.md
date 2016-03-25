@@ -24,6 +24,10 @@ Given any computational model we also have the intuition that increasing the tra
 
 
 #Methodology
-After cleaning up the data, we will apply a simple one layer neural network with a Logloss layer that computes the performance. We start by a small batch of data, and gradually increase the size of the training data up to a point when no significant increase in the performance is noted. 
-At this point, we will increase the complexity of our model, by iteratively changing our architecture to one that includes many more different hidden layers. Each time the amount of data that will produce the optimum accuracy is noted, along with performance metrics discussed in our Metrics section. 
+After cleaning up the data, we will apply a simple one layer neural network to the data. The optimization is performed using a Logloss cost function. We start by a small batch of data, and gradually increase the size of the training data up to a point when no significant increase in the performance is noted. 
+
+At this point, we will increase the complexity of our model, by iteratively changing our architecture to one that includes many more hidden layers. Each time the amount of data that will produce the optimum accuracy is noted, along with performance metrics discussed in our Metrics section. 
+
+To be able to experiment with larger and larger volumes of data, we will set up a high performance computing center and balance the load on as many GPUs as our budget allows. This would make the experimenting phase possible within a reasonable time frame. 
+
  
