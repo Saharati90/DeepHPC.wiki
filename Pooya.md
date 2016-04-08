@@ -41,3 +41,32 @@ Reference:
 [1] https://www.tensorflow.org/
 
 [2] https://en.wikipedia.org/wiki/TensorFlow
+
+
+
+
+
+
+Here is the brief description for works which are done:
+
+1) TensorFlow is installed and setup.
+2) TensorFlow classes and functions which are useful in developing the network are developed and learned.
+3) Tools for providing visual results in TensorFlow are learned.
+4) To get familiar with TensorFlow a simple classification model with softmax layer is implemented and trained. Following is the architecture of this simple classifier:
+
+
+
+
+
+
+
+
+
+
+
+
+					(image credit: www.tensorflow.com)
+
+In which y = softmax(wx + b)
+
+To update the weights and biases in this model we used gradient descent optimizer to minimize the cross entropy as the cost function of the model.
