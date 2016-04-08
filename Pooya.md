@@ -50,9 +50,14 @@ Reference:
 Here is the brief description for works which are done:
 
 1) TensorFlow is installed and setup.
+
 2) TensorFlow classes and functions which are useful in developing the network are developed and learned.
+
 3) Tools for providing visual results in TensorFlow are learned.
-4) To get familiar with TensorFlow a simple classification model with softmax layer is implemented and trained. Following is the architecture of this simple classifier:
+
+4) To get familiar with TensorFlow a simple classification model with softmax layer is implemented and trained.
+
+Following is the architecture of this simple classifier:
 
 
 
