@@ -61,17 +61,9 @@ Here is the brief description for works which are done:
 Following is the architecture of this simple classifier:
 
 
+![tens](https://github.com/Saharati90/DeepHPC/blob/master/images/1.png?raw=true)
 
-
-
-
-
-
-
-
-
-
-					(image credit: www.tensorflow.com)
+_image credit: www.tensorflow.com_
 
 In which y = softmax(wx + b)
 
