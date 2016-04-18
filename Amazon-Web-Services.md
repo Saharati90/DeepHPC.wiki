@@ -6,3 +6,8 @@ The instance currently created is on the free tier and is for testing purposes. 
 ```python
 chmod 400 aws-dev.pem
 ````
+3. We must connect to our instance using this public DNS: `ec2-54-201-40-120.us-west-2.compute.amazonaws.com`:
+```python
+ssh -i "aws-dev.pem" ec2-user@ec2-54-201-40-120.us-west-2.compute.amazonaws.com
+```
+>The username will change when we change the instance "type" (switching from free tier).
