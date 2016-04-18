@@ -68,3 +68,14 @@ _image credit: www.tensorflow.com_
 In which y = softmax(wx + b)
 
 To update the weights and biases in this model we used gradient descent optimizer to minimize the cross entropy as the cost function of the model.
+
+
+
+===============================================================
+The system which we are doing our simulations has two GPUs, so to take the advantage of these available GPUs we have taken the following strategy:
+
+Our strategy in taking the advantage of two GPUs:
+
+1) We are splitting the data in different batches. Each GPU will do the training in one of the two batches which is loaded to each of them each time. It is very important to consider that the hyper-parameters of the Neural Network are updated in each step of training, so by considering that we have two different updates resulted from each GPU we will average the results of two GPUs to get the new hyper-parameters.
+
+2) There is a high latency in transferring the data from/to GPU. Therefore, we are making some queues in which the input data is putted in this queue each time the GPUs are training the batches. This will decrease the negative effect of the latency associated with GPUs' data transfer.
