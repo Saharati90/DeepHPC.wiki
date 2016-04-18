@@ -1,4 +1,5 @@
 ## Installing Packages
+Log in to the instance, and do the following:
 ```python
 
 sudo apt-get update
