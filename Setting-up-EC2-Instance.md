@@ -17,6 +17,18 @@ sudo apt-get install -y linux-image-extra-virtual
 sudo reboot # Not sure why this is needed
 
 
+# Install latest Linux headers
+sudo apt-get install -y linux-source linux-headers-`uname -r` 
+# Install CUDA 7.0 (note – don't use any other version)
+wget http://developer.download.nvidia.com/compute/cuda/7_0/Prod/local_installers/cuda_7.0.28_linux.run
+chmod +x cuda_7.0.28_linux.run
+./cuda_7.0.28_linux.run -extract=`pwd`/nvidia_installers
+cd nvidia_installers
+sudo ./NVIDIA-Linux-x86_64-346.46.run 
+sudo modprobe nvidia
+sudo ./cuda-linux64-rel-7.0.28-19326674.run 
+cd
+
 
 
 ```
