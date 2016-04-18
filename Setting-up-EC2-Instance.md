@@ -1,6 +1,6 @@
 ## Installing Packages
 Log in to the instance, and do the following:
-```python
+```sh
 
 sudo apt-get update
 sudo apt-get upgrade -y # choose “install package maintainers version”
