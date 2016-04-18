@@ -3,6 +3,6 @@ The instance currently created is on the free tier and is for testing purposes. 
 ## Connecting to EC2 instance
 1. Locate the private key (ask Mohsen for instructions on how to create one if you don't already know).
 2. Our key must not be publicly viewable for SSH to work. Use this command if needed: 
-```bash
+```python
 chmod 400 aws-dev.pem
 ````
